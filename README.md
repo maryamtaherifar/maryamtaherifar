@@ -1,16 +1,21 @@
-## Hi there 👋
+# Maryam Taherifar
 
-<!--
-**maryamtaherifar/maryamtaherifar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 📫 How to reach me: maryaaam77.taheriii33@gmail.com
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🖥 Skills
+
+- Machine Learning
+- Deep Learning
+- Speech & Audio Signal Processing
+
+### ⚙️ Tech Stack
+
+![Bootstrap](https://img.shields.io/badge/-Python-05122A?style=flat-square&logo=Python&color=353535) ![MATLAB](https://img.shields.io/badge/-MATLAB-05122A?style=flat-square&logo=Mathworks&color=353535)
+
+
+<div>
+  <img width="45%" align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hejazizo&show_icons=true&locale=en&layout=compact" alt="maryamtaherifar" />
+  <img width="50%"  src="https://github-readme-streak-stats.herokuapp.com/?user=hejazizo&" alt="maryamtaherifar" />
+</div>
+
