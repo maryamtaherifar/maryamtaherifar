@@ -15,7 +15,7 @@
 
 
 <div>
-  <img width="45%" align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hejazizo&show_icons=true&locale=en&layout=compact" alt="maryamtaherifar" />
-  <img width="50%"  src="https://github-readme-streak-stats.herokuapp.com/?user=hejazizo&" alt="maryamtaherifar" />
+  <img width="45%" align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=maryamtaherifar&show_icons=true&locale=en&layout=compact" alt="maryamtaherifar" />
+  <img width="50%"  src="https://github-readme-streak-stats.herokuapp.com/?user=maryamtaherifar&" alt="maryamtaherifar" />
 </div>
 
